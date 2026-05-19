@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "mongpt": {
+      "command": "node",
+      "args": [
+        "--experimental-transform-types",
+        "/home/nadir95400/nodejs/CoursNodeJs/src/adapters/mcp/server.ts"
+      ],
+      "env": {
+        "OLLAMA_URL": "http://localhost:11434",
+        "EMBED_MODEL": "nomic-embed-text"
+      }
+    }
+  }
+}
